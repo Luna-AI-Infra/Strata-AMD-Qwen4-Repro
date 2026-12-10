@@ -1,0 +1,372 @@
+{
+  "short_context": [
+    {
+      "card": "mi50",
+      "input_tokens": 507,
+      "mtp_window": 3,
+      "actual_slots": 6425,
+      "prefill_tps": 296.4565547889136,
+      "effective_decode_tps": 78.412153883852,
+      "mtp_acceptance": 0.6545454545454545,
+      "expert_hits": 152194,
+      "expert_lookups": 159360,
+      "expert_hit_fraction": 0.9550326305220883,
+      "expert_hit_fraction_median": 0.9782003012048193,
+      "decode_values": [
+        53.16939436736728,
+        78.412153883852,
+        79.35523868567886
+      ]
+    },
+    {
+      "card": "mi50",
+      "input_tokens": 4047,
+      "mtp_window": 3,
+      "actual_slots": 6425,
+      "prefill_tps": 717.654986522911,
+      "effective_decode_tps": 83.21414640488882,
+      "mtp_acceptance": 0.6832298136645962,
+      "expert_hits": 153725,
+      "expert_lookups": 155520,
+      "expert_hit_fraction": 0.9884580761316872,
+      "expert_hit_fraction_median": 0.9884375,
+      "decode_values": [
+        83.21414640488882,
+        83.79705400981997,
+        81.8676047329709
+      ]
+    },
+    {
+      "card": "rx580",
+      "input_tokens": 507,
+      "mtp_window": 2,
+      "actual_slots": 2248,
+      "prefill_tps": 99.56012881941717,
+      "effective_decode_tps": 26.195153896529145,
+      "mtp_acceptance": 0.8317307692307693,
+      "expert_hits": 109896,
+      "expert_lookups": 134080,
+      "expert_hit_fraction": 0.8196300715990453,
+      "expert_hit_fraction_median": 0.853558394160584,
+      "decode_values": [
+        21.97085428860777,
+        26.780483722487237,
+        26.195153896529145
+      ]
+    },
+    {
+      "card": "rx580",
+      "input_tokens": 4047,
+      "mtp_window": 2,
+      "actual_slots": 2248,
+      "prefill_tps": 105.43592950095744,
+      "effective_decode_tps": 26.129914669497406,
+      "mtp_acceptance": 0.8229665071770335,
+      "expert_hits": 115959,
+      "expert_lookups": 134720,
+      "expert_hit_fraction": 0.8607407957244656,
+      "expert_hit_fraction_median": 0.8604609929078014,
+      "decode_values": [
+        26.230583220623796,
+        25.968756340028403,
+        26.129914669497406
+      ]
+    }
+  ],
+  "long_context": [
+    {
+      "input_tokens": 10000,
+      "prompt_tokens_read": 10000,
+      "output_tokens": 512,
+      "prefill_tps": 724.3175118244834,
+      "effective_decode_tps": 54.538288648153475,
+      "prefill_s": 13.8061,
+      "decode_s": 9.3879,
+      "gen_done_s": 23.19708970800275,
+      "ttft_s": 13.841740540010505,
+      "accepted": 269,
+      "offered": 484,
+      "acceptance": 0.5557851239669421,
+      "expert_hits": 218328,
+      "expert_lookups": 232640,
+      "actual_slots": 5568,
+      "startup_min_free_mib": 1497,
+      "case": "context-10000-attempt1",
+      "expert_hit_fraction": 0.9384800550206327,
+      "kv_block_hit_fraction": 0.985,
+      "kv_block_reads": 3733130,
+      "logical_kv_ram_read_mib": 225.4
+    },
+    {
+      "input_tokens": 32768,
+      "prompt_tokens_read": 32768,
+      "output_tokens": 512,
+      "prefill_tps": 777.3402286852968,
+      "effective_decode_tps": 55.953226599639365,
+      "prefill_s": 42.154,
+      "decode_s": 9.1505,
+      "gen_done_s": 51.308602268996765,
+      "ttft_s": 42.189749714991194,
+      "accepted": 294,
+      "offered": 434,
+      "acceptance": 0.6774193548387096,
+      "expert_hits": 194181,
+      "expert_lookups": 208640,
+      "actual_slots": 5568,
+      "startup_min_free_mib": 1483,
+      "case": "context-32768-attempt1",
+      "expert_hit_fraction": 0.9306988113496932,
+      "kv_block_hit_fraction": 0.892,
+      "kv_block_reads": 3347980,
+      "logical_kv_ram_read_mib": 1456.9
+    },
+    {
+      "input_tokens": 131072,
+      "prompt_tokens_read": 131072,
+      "output_tokens": 512,
+      "prefill_tps": 707.044607269065,
+      "effective_decode_tps": 49.63693298044576,
+      "prefill_s": 185.3801,
+      "decode_s": 10.3149,
+      "gen_done_s": 195.7037284620019,
+      "ttft_s": 185.42469341200194,
+      "accepted": 279,
+      "offered": 464,
+      "acceptance": 0.6012931034482759,
+      "expert_hits": 208663,
+      "expert_lookups": 223040,
+      "actual_slots": 5568,
+      "startup_min_free_mib": 1497,
+      "case": "context-131072-attempt1",
+      "expert_hit_fraction": 0.9355407101865136,
+      "kv_block_hit_fraction": 0.8456,
+      "kv_block_reads": 3579080,
+      "logical_kv_ram_read_mib": 2225.6
+    },
+    {
+      "input_tokens": 524288,
+      "prompt_tokens_read": 524288,
+      "output_tokens": 512,
+      "prefill_tps": 519.5611366906161,
+      "effective_decode_tps": 37.03194728733754,
+      "prefill_s": 1009.0978,
+      "decode_s": 13.825899999999999,
+      "gen_done_s": 1022.9552978790016,
+      "ttft_s": 1009.1756449810055,
+      "accepted": 254,
+      "offered": 514,
+      "acceptance": 0.49416342412451364,
+      "expert_hits": 232539,
+      "expert_lookups": 247040,
+      "actual_slots": 5568,
+      "startup_min_free_mib": 1483,
+      "case": "context-524288-attempt1",
+      "expert_hit_fraction": 0.9413010038860103,
+      "kv_block_hit_fraction": 0.8343,
+      "kv_block_reads": 3964240,
+      "logical_kv_ram_read_mib": 2645.5
+    },
+    {
+      "input_tokens": 1000000,
+      "prompt_tokens_read": 1000000,
+      "output_tokens": 512,
+      "prefill_tps": 392.9690141181585,
+      "effective_decode_tps": 30.81478628260529,
+      "prefill_s": 2544.7299,
+      "decode_s": 16.6154,
+      "gen_done_s": 2561.4028790879966,
+      "ttft_s": 2544.8445051580056,
+      "accepted": 270,
+      "offered": 482,
+      "acceptance": 0.5601659751037344,
+      "expert_hits": 217460,
+      "expert_lookups": 231680,
+      "actual_slots": 5568,
+      "startup_min_free_mib": 1497,
+      "case": "context-1000000-attempt1",
+      "expert_hit_fraction": 0.9386222375690608,
+      "kv_block_hit_fraction": 0.785,
+      "kv_block_reads": 3717710,
+      "logical_kv_ram_read_mib": 3219.7
+    }
+  ],
+  "expert_cache_per_request": [
+    {
+      "card": "mi50",
+      "request": "context_512-r1",
+      "input_tokens": 507,
+      "expert_hits": 48142,
+      "expert_lookups": 53120,
+      "expert_hit_fraction": 0.9062876506024097,
+      "effective_decode_tps": 53.16939436736728,
+      "done_raw": "DONE 128 507 1777.2 2407.4 length 72 110 0 48142 53120 0 0 0.0 507 0 chunk=506 experts_streamed=2803"
+    },
+    {
+      "card": "mi50",
+      "request": "context_512-r2",
+      "input_tokens": 507,
+      "expert_hits": 51962,
+      "expert_lookups": 53120,
+      "expert_hit_fraction": 0.9782003012048193,
+      "effective_decode_tps": 78.412153883852,
+      "done_raw": "DONE 128 507 1710.2 1632.4 length 72 110 0 51962 53120 0 0 0.0 507 0 chunk=506 experts_streamed=2308"
+    },
+    {
+      "card": "mi50",
+      "request": "context_512-r3",
+      "input_tokens": 507,
+      "expert_hits": 52090,
+      "expert_lookups": 53120,
+      "expert_hit_fraction": 0.9806099397590361,
+      "effective_decode_tps": 79.35523868567886,
+      "done_raw": "DONE 128 507 1706.1 1613.0 length 72 110 0 52090 53120 0 0 0.0 507 0 chunk=506 experts_streamed=2235"
+    },
+    {
+      "card": "mi50",
+      "request": "context_4096-r1",
+      "input_tokens": 4047,
+      "expert_hits": 50503,
+      "expert_lookups": 51200,
+      "expert_hit_fraction": 0.98638671875,
+      "effective_decode_tps": 83.21414640488882,
+      "done_raw": "DONE 128 4047 5657.6 1538.2 length 74 106 0 50503 51200 0 0 0.0 4047 0 chunk=4046 experts_streamed=4889"
+    },
+    {
+      "card": "mi50",
+      "request": "context_4096-r2",
+      "input_tokens": 4047,
+      "expert_hits": 50608,
+      "expert_lookups": 51200,
+      "expert_hit_fraction": 0.9884375,
+      "effective_decode_tps": 83.79705400981997,
+      "done_raw": "DONE 128 4047 5591.1 1527.5 length 74 106 0 50608 51200 0 0 0.0 4047 0 chunk=4046 experts_streamed=4889"
+    },
+    {
+      "card": "mi50",
+      "request": "context_4096-r3",
+      "input_tokens": 4047,
+      "expert_hits": 52614,
+      "expert_lookups": 53120,
+      "expert_hit_fraction": 0.9904743975903615,
+      "effective_decode_tps": 81.8676047329709,
+      "done_raw": "DONE 128 4047 5639.2 1563.5 length 72 110 0 52614 53120 0 0 0.0 4047 0 chunk=4046 experts_streamed=4889"
+    },
+    {
+      "card": "rx580",
+      "request": "context_512-r1",
+      "input_tokens": 507,
+      "expert_hits": 33817,
+      "expert_lookups": 45120,
+      "expert_hit_fraction": 0.7494902482269503,
+      "effective_decode_tps": 21.97085428860777,
+      "done_raw": "DONE 128 507 5112.7 5825.9 length 57 70 0 33817 45120 0 0 0.0 507 0 chunk=506 experts_streamed=5725"
+    },
+    {
+      "card": "rx580",
+      "request": "context_512-r2",
+      "input_tokens": 507,
+      "expert_hits": 37420,
+      "expert_lookups": 43840,
+      "expert_hit_fraction": 0.853558394160584,
+      "effective_decode_tps": 26.780483722487237,
+      "done_raw": "DONE 128 507 5092.4 4779.6 length 59 68 0 37420 43840 0 0 0.0 507 0 chunk=506 experts_streamed=5314"
+    },
+    {
+      "card": "rx580",
+      "request": "context_512-r3",
+      "input_tokens": 507,
+      "expert_hits": 38659,
+      "expert_lookups": 45120,
+      "expert_hit_fraction": 0.8568040780141843,
+      "effective_decode_tps": 26.195153896529145,
+      "done_raw": "DONE 128 507 5091.0 4886.4 length 57 70 0 38659 45120 0 0 0.0 507 0 chunk=506 experts_streamed=5280"
+    },
+    {
+      "card": "rx580",
+      "request": "context_4096-r1",
+      "input_tokens": 4047,
+      "expert_hits": 38174,
+      "expert_lookups": 44480,
+      "expert_hit_fraction": 0.858228417266187,
+      "effective_decode_tps": 26.230583220623796,
+      "done_raw": "DONE 128 4047 38383.5 4879.8 length 58 69 0 38174 44480 0 0 0.0 4047 0 chunk=512 experts_streamed=32427"
+    },
+    {
+      "card": "rx580",
+      "request": "context_4096-r2",
+      "input_tokens": 4047,
+      "expert_hits": 38824,
+      "expert_lookups": 45120,
+      "expert_hit_fraction": 0.8604609929078014,
+      "effective_decode_tps": 25.968756340028403,
+      "done_raw": "DONE 128 4047 38375.9 4929.0 length 57 70 0 38824 45120 0 0 0.0 4047 0 chunk=512 experts_streamed=32448"
+    },
+    {
+      "card": "rx580",
+      "request": "context_4096-r3",
+      "input_tokens": 4047,
+      "expert_hits": 38961,
+      "expert_lookups": 45120,
+      "expert_hit_fraction": 0.863497340425532,
+      "effective_decode_tps": 26.129914669497406,
+      "done_raw": "DONE 128 4047 38404.1 4898.6 length 57 70 0 38961 45120 0 0 0.0 4047 0 chunk=512 experts_streamed=32455"
+    }
+  ],
+  "current_trace_guard": {
+    "status": "passed",
+    "command": [
+      "python3",
+      "${WORKSPACE}/experiments/runs/2026-12-08-amd-throughput-report/profile.py"
+    ],
+    "temp_limit_c": null,
+    "client_date": "2026-12-08",
+    "wall_seconds": 526.8734686374664
+  },
+  "trace_output_parity": [
+    {
+      "name": "warmup",
+      "all_ids_equal_confirm": true,
+      "current_tokens": 32,
+      "normal_tokens": 32
+    },
+    {
+      "name": "context_512-r1",
+      "all_ids_equal_confirm": true,
+      "current_tokens": 128,
+      "normal_tokens": 128
+    },
+    {
+      "name": "context_512-r2",
+      "all_ids_equal_confirm": true,
+      "current_tokens": 128,
+      "normal_tokens": 128
+    },
+    {
+      "name": "context_512-r3",
+      "all_ids_equal_confirm": true,
+      "current_tokens": 128,
+      "normal_tokens": 128
+    },
+    {
+      "name": "context_4096-r1",
+      "all_ids_equal_confirm": true,
+      "current_tokens": 128,
+      "normal_tokens": 128
+    },
+    {
+      "name": "context_4096-r2",
+      "all_ids_equal_confirm": true,
+      "current_tokens": 128,
+      "normal_tokens": 128
+    },
+    {
+      "name": "context_4096-r3",
+      "all_ids_equal_confirm": true,
+      "current_tokens": 128,
+      "normal_tokens": 128
+    }
+  ],
+  "normal_median_vs_profile": "Do not replace normal throughput with profiler speed. Trace has7 requests and same frozen history as B13 confirm; report parity explicitly.",
+  "no_physical_link_or_dram_counters": true,
+  "cpu_perf_available": false
+}

@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-10",
+  "kind": "Clean HIP builds, no GPU execution",
+  "kernel": "5.15.0-208-generic",
+  "host_gpus": "two NVIDIA2080Ti; MI50/RX580 absent",
+  "compiler": "HIP6.2.41134-65d174c3e; clang18.0.0git roc-6.2.4; GCC11.4.0",
+  "cards": {
+    "mi50": {
+      "full_build": "passed",
+      "target": "gfx906",
+      "code_object_arches": [
+        "gfx906"
+      ],
+      "gpu_inference_executed": false,
+      "artifacts": [
+        {
+          "name": "cmake/strata",
+          "bytes": 30748864,
+          "sha256": "162f637f7c5e638e3eb7b30b55bf7359e22ef336306091c6767589e834c297b3"
+        },
+        {
+          "name": "lib/hip_readonly_staging.so",
+          "bytes": 8720,
+          "sha256": "d3a606de8cd03505caa7a515fe7932c1aa04715df3616bef7a8512a5462d7841"
+        },
+        {
+          "name": "lib/hip_sysfs_meminfo.so",
+          "bytes": 13576,
+          "sha256": "f52c18439a9b15a164f95659cdc1291d10bd792f5dd017b46ae3d2cceb1cacd4"
+        },
+        {
+          "name": "lib/register_gemm_typed.so",
+          "bytes": 148152,
+          "sha256": "219b17d5419f2e54794aa958857de47e21d2574ac48166d95eaf557cee30c56f"
+        },
+        {
+          "name": "lib/rx580_portable_gemm.so",
+          "bytes": 23024,
+          "sha256": "cc02fa6942e2d4d66277bcb5ad3f8e8af8a782c581c1ee3d5773edc80c0ecbee"
+        }
+      ],
+      "warning_lines": 2975,
+      "error_lines": 0
+    },
+    "rx580": {
+      "full_build": "passed",
+      "target": "gfx803",
+      "code_object_arches": [
+        "gfx803"
+      ],
+      "gpu_inference_executed": false,
+      "artifacts": [
+        {
+          "name": "cmake/strata",
+          "bytes": 37208048,
+          "sha256": "c88736a543a7227b3c1a58a09ccab371c7b7ffc8c2585db3084e047434a5bfc8"
+        },
+        {
+          "name": "lib/hip_readonly_staging.so",
+          "bytes": 8720,
+          "sha256": "ff5685330d85905dcadeb31c5c2c1f81b64a8cd76f618c318b5e4d5b3a381af3"
+        },
+        {
+          "name": "lib/hip_sysfs_meminfo.so",
+          "bytes": 13576,
+          "sha256": "8f9586a5ceaf7057d7171ab2fd832ea24ed6e1cee38bc7f60309bdd4cf62f5f7"
+        },
+        {
+          "name": "lib/register_gemm_typed.so",
+          "bytes": 155568,
+          "sha256": "d09b4fa0c5e2bad1c7f9eae05637675f98cb03eceb941320d0fa25cc11f6f354"
+        },
+        {
+          "name": "lib/rx580_portable_gemm.so",
+          "bytes": 23072,
+          "sha256": "5fda26786730ec9bb0b1f37f564146223b5efabe31e45a8467cc37cf4ee5be90"
+        }
+      ],
+      "warning_lines": 2977,
+      "error_lines": 0
+    }
+  },
+  "scope": "No model weights loaded, no AMD performance/quality replay. Binary identity with historical executables is not asserted."
+}

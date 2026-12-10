@@ -1,0 +1,41 @@
+{
+  "local_cpu_checks": [
+    "syntax:build.py",
+    "syntax:prepare.py",
+    "syntax:bench.py",
+    "syntax:run_case.py",
+    "syntax:qwen4_mtp_q4_rt.py",
+    "syntax:prepare_rx580_libs.py",
+    "syntax:prepare_matched_rocm_libs.py",
+    "dry-run:build.py:mi50",
+    "dry-run:bench.py:mi50",
+    "dry-run:prepare.py:mi50",
+    "dry-run:build.py:rx580",
+    "dry-run:bench.py:rx580",
+    "dry-run:prepare.py:rx580",
+    "exact-token-count:math",
+    "exact-token-count:context_512",
+    "exact-token-count:context_4096",
+    "long-fixture-and-plan:10000",
+    "long-fixture-and-plan:32768",
+    "long-fixture-and-plan:131072",
+    "long-fixture-and-plan:524288",
+    "long-fixture-and-plan:1000000"
+  ],
+  "privacy_patterns_passed": true,
+  "omitted_unrelated_upstream_helpers": [
+    "upstream/terminal/tools/test_bench_host.py",
+    "upstream/engine/src/ling32/sycl/tools/l32sy_push.py",
+    "upstream/terminal/tools/test_ling32_tokenizer_convert.py",
+    "upstream/terminal/tools/test_setup_cmake_paths.py",
+    "upstream/terminal/tools/test_strata_bench.py",
+    "upstream/terminal/tools/dflash2/mk_prompts.py",
+    "upstream/terminal/tools/dflash2/run_one.ps1",
+    "upstream/terminal/tools/dflash2/test_port.py"
+  ],
+  "public_contact_fields_removed": [],
+  "license_copyright_names_retained": true,
+  "gpu_replay": false,
+  "clean_hip_build": true,
+  "exact_readonly_staging_revision_reconciled": true
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "Package": "hipblas",
+    "Version": "2.1.0.60102-119~22.04",
+    "Filename": "pool/main/h/hipblas/hipblas_2.1.0.60102-119~22.04_amd64.deb",
+    "Size": "135158",
+    "SHA256": "212ec7714bd4cb227cfa357ae4ae634b689c66b0acf720caed64d67517d8bda9"
+  },
+  {
+    "Package": "rocblas",
+    "Version": "4.1.2.60102-119~22.04",
+    "Filename": "pool/main/r/rocblas/rocblas_4.1.2.60102-119~22.04_amd64.deb",
+    "Size": "136507724",
+    "SHA256": "4a406530e2f11902d0fb1eff582d77daf3f560b46a162f372c5920623cc36ede"
+  },
+  {
+    "Package": "rocsolver",
+    "Version": "3.25.0.60102-119~22.04",
+    "Filename": "pool/main/r/rocsolver/rocsolver_3.25.0.60102-119~22.04_amd64.deb",
+    "Size": "62921060",
+    "SHA256": "5af2f184f7b36bdb4e2092716c8c68d1293cc94b0a919a20a5b99401368da4da"
+  },
+  {
+    "Package": "rocsparse",
+    "Version": "3.1.2.60102-119~22.04",
+    "Filename": "pool/main/r/rocsparse/rocsparse_3.1.2.60102-119~22.04_amd64.deb",
+    "Size": "37690224",
+    "SHA256": "e266195b9f589c36845c0046a438dc6c557fe6516f21809734a4c6adc597c5cd"
+  }
+]

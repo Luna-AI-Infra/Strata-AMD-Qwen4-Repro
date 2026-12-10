@@ -1,0 +1,118 @@
+{
+  "engine_commit": "ac85058cad203cbd5aa2ea726fe2156a162eb0ef",
+  "overlays": [
+    {
+      "path": "overlays/rx580/native_mmvq.cu",
+      "original_sha256": "ed3102b46d938035698cb35e3abb02f9b241567fc7cc1b9074c14635fd8e4b35"
+    },
+    {
+      "path": "overlays/rx580/fused_gr.cu",
+      "original_sha256": "b8bcee10901871e71e242f6a4cda2a8f7257da2420b67f74b0430eaa069b858d"
+    },
+    {
+      "path": "overlays/rx580/iq_kernels.cu",
+      "original_sha256": "2657e021d4b7d40749de55663b24366adba36ae3d561f2a6d05fe0f610c62833"
+    },
+    {
+      "path": "overlays/mi50/native_mmvq.cu",
+      "original_sha256": "5263802df5952acc30dd83c25e12c8982457e1ab5cb2f29921b23401f1661a71"
+    },
+    {
+      "path": "overlays/mi50/fused_gr.cu",
+      "original_sha256": "1e672991cd5bcebb265d427548650992a3683767cee5149d1757d3e22fa314c8"
+    },
+    {
+      "path": "operators/register_gemm_typed.cpp",
+      "original_sha256": "6ca041743022ad6d0d5cdf495e1c445abba2ff81105c52138f83cf73414a6804"
+    },
+    {
+      "path": "operators/rx580_portable_gemm.cpp",
+      "original_sha256": "8ca9e3749adfc066ddcead857e8169c1e9b2c18db3bb859dd9b74ab4ad7121e3"
+    },
+    {
+      "path": "operators/hip_readonly_staging.cpp",
+      "original_sha256": "a62f7ba06e4b30d0d0410528ded3e3a2832e2a0d3969919f8e506e1e78570c53"
+    },
+    {
+      "path": "operators/hip_sysfs_meminfo.cpp",
+      "original_sha256": "e7ff4c34c19cdf598f837e1cf80caf1db80947bc3a886530da98e226081964d8"
+    },
+    {
+      "path": "tools/qwen4_mtp_q4_rt.py",
+      "original_sha256": "bc5d47b6f0e4b2bb21c53d93d7f562327f5d059d2ec4ad132e3e8e62f6a892e2"
+    },
+    {
+      "path": "dependencies/rocm-6.1.2-packages.json",
+      "original_sha256": "d0b716790a4efc665d891f28943db12dcc25b9ae1b4bcbb4ba5fccebf61bc4c7"
+    },
+    {
+      "path": "dependencies/gfx803-provenance.json",
+      "original_sha256": "da205dc4233898fcb23e72e3ea6dcd0964f2a80afe83676ffc8951b2289a26d4"
+    }
+  ],
+  "export": "Fresh source snapshot; no private Git history or binary libraries.",
+  "validation": "Exact ac85058 base plus exported overlays passed clean HIP builds for gfx906/gfx803; portable AMD GPU replay not performed. Text LF normalization and contact redaction documented in VALIDATION.json.",
+  "base_git_archive_sha256": "c1106cb5e52f007bc84b8bd7bc03ffa934e56284c7607ba78a6f62a2020f1b1a",
+  "text_export": "LF-normalized source; contact metadata redacted and unrelated private-path helpers omitted, recorded in VALIDATION.json.",
+  "readonly_staging_source_sha256": "a62f7ba06e4b30d0d0410528ded3e3a2832e2a0d3969919f8e506e1e78570c53",
+  "readonly_staging_provenance": "2026-12-10 readback from deployed staging source matched v1 exact SHA; v2/v3 are archived alternatives, not defaults.",
+  "public_export_commits": [
+    {
+      "files": [
+        "upstream",
+        "LICENSE"
+      ],
+      "commit": "d8dcae42493a99e22c61d416ae51a075769624b2",
+      "kind": "source export; historical validation described in CHANGES.md"
+    },
+    {
+      "files": [
+        "overlays/mi50/native_mmvq.cu"
+      ],
+      "commit": "2c25aed3fc55235a8b2520172dd80be5a3887ca4",
+      "kind": "source export; historical validation described in CHANGES.md"
+    },
+    {
+      "files": [
+        "overlays/mi50/fused_gr.cu"
+      ],
+      "commit": "95f0c9db36360bc81fcf6153b515834ba48e5888",
+      "kind": "source export; historical validation described in CHANGES.md"
+    },
+    {
+      "files": [
+        "overlays/rx580/fused_gr.cu"
+      ],
+      "commit": "2bdf0772c402042da058ba5c47c0e39b07993fc5",
+      "kind": "source export; historical validation described in CHANGES.md"
+    },
+    {
+      "files": [
+        "overlays/rx580/native_mmvq.cu"
+      ],
+      "commit": "eeb1c17cd8e15075ac1afc3038cd496b47283f53",
+      "kind": "source export; historical validation described in CHANGES.md"
+    },
+    {
+      "files": [
+        "overlays/rx580/iq_kernels.cu"
+      ],
+      "commit": "f0334e609714c4cf14a12710558a23ef35442c56",
+      "kind": "source export; historical validation described in CHANGES.md"
+    },
+    {
+      "files": [
+        "operators/register_gemm_typed.cpp"
+      ],
+      "commit": "64da9fbe24d01aff803d9ed5b437dc86a6851481",
+      "kind": "source export; historical validation described in CHANGES.md"
+    },
+    {
+      "files": [
+        "operators"
+      ],
+      "commit": "39b74baae17d97e4f7052df0cc8db5c81e60b56a",
+      "kind": "source export; historical validation described in CHANGES.md"
+    }
+  ]
+}

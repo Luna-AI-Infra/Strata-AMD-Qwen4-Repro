@@ -1,0 +1,68 @@
+{
+  "binary": "${WORKSPACE}/experiments/runs/2026-12-06-mi50-hotspots/deploy/strata",
+  "binary_sha256": "1b0aa1676f6850b2f2fefa415928ee5fdbfb84bb2ebe1cdd700406cb379ef80c",
+  "environment": {
+    "Q4_CARD": "mi50",
+    "Q4_SDMA": "1",
+    "Q4_OPT_BINARY": "${WORKSPACE}/experiments/runs/2026-12-06-mi50-hotspots/deploy/strata",
+    "STRATA_GFX906_MMVQ_ROWS": "auto",
+    "STRATA_GFX906_GR_UP_TILE": "8",
+    "STRATA_SH_STREAM": "0",
+    "STRATA_VERIFY_DEVICE_HITS": "1",
+    "Q4_PCIE_FRAC": "0",
+    "Q4_RESERVE": "768",
+    "Q4_EXPERT_CACHE": "5200",
+    "HSA_ENABLE_SDMA": "1",
+    "LD_LIBRARY_PATH": "/opt/rocm/lib",
+    "LD_PRELOAD": "${WORKSPACE}/experiments/runs/2026-12-07-rx580/hip_sysfs_meminfo.so",
+    "STRATA_HIP_SYSFS_MEMINFO": "1"
+  },
+  "parent_noMTP_sha": "1b0aa1676f6850b2f2fefa415928ee5fdbfb84bb2ebe1cdd700406cb379ef80c",
+  "memory_policy": "Common explicit largest-blob cache budget across MTP widths; actual slots validated from logs. Per-card budgets differ for physical VRAM.",
+  "mtp": true,
+  "window": 3,
+  "actual_slots": 6425,
+  "metrics": {
+    "507": {
+      "prefill_tps": 296.4565547889136,
+      "effective_decode_tps": 78.412153883852,
+      "gen_done_s": 3.343380268997862,
+      "accepted": 216,
+      "offered": 330,
+      "acceptance": 0.6545454545454545,
+      "decode_values": [
+        53.16939436736728,
+        78.412153883852,
+        79.35523868567886
+      ]
+    },
+    "4047": {
+      "prefill_tps": 717.654986522911,
+      "effective_decode_tps": 83.21414640488882,
+      "gen_done_s": 7.19683416299813,
+      "accepted": 220,
+      "offered": 322,
+      "acceptance": 0.6832298136645962,
+      "decode_values": [
+        83.21414640488882,
+        83.79705400981997,
+        81.8676047329709
+      ]
+    }
+  },
+  "target_tps": 50,
+  "target_met_all_contexts": true,
+  "scope": "Single card/request,507/4047x3,128out,math32warmup,greedy,KVint8/context8192; MTP effective output throughput with acceptance. Not generic quality or HTTP concurrency qualification.",
+  "quality_guaranteed": false,
+  "system_default_changed": false,
+  "rollback": "Omit --mtp to use historical noMTP; keep previous artifacts. Window changes explicit --spec/--mtp-max-t.",
+  "max_context": 1001024,
+  "kv_resident": 8192,
+  "mtp_window": 32768,
+  "prefill": "auto:8192",
+  "output_tokens": 512,
+  "repeats_per_length": 1,
+  "measurement": "one full prefill and512 emitted tokens per length; not median; independent process per length, math32 warmup first",
+  "previous_context8192_budget": 6000,
+  "cache_budget_reason": "CPU session_bytes preflight shows common1M capacity adds1468MiB GPU arena; use5200 largest-blob budget consistently across all5 lengths, instead of unexecuted5600 proposal, to leave enough headroom."
+}

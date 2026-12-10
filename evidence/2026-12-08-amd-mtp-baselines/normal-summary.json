@@ -1,0 +1,357 @@
+{
+  "cards": {
+    "mi50": {
+      "status": "completed_sweep",
+      "card": "mi50",
+      "steps": [
+        {
+          "case": "mi50-mtp2-smoke-a2",
+          "card": "mi50",
+          "window": 2,
+          "smoke": true,
+          "slots": 6425,
+          "min_logged_free_mib": 1400,
+          "groups": {
+            "507": {
+              "prefill_tps": 284.16096850128906,
+              "effective_decode_tps": 33.47280334728033,
+              "gen_done_s": 2.262602988004801,
+              "accepted": 7,
+              "offered": 8,
+              "acceptance": 0.875,
+              "decode_values": [
+                33.47280334728033
+              ]
+            }
+          }
+        },
+        {
+          "case": "mi50-mtp2-normal-a2",
+          "card": "mi50",
+          "window": 2,
+          "smoke": false,
+          "slots": 6425,
+          "min_logged_free_mib": 1385,
+          "groups": {
+            "507": {
+              "prefill_tps": 294.7331705615626,
+              "effective_decode_tps": 73.51252010107972,
+              "gen_done_s": 3.462211481994018,
+              "accepted": 173,
+              "offered": 208,
+              "acceptance": 0.8317307692307693,
+              "decode_values": [
+                51.93962019152735,
+                73.51252010107972,
+                77.06201083684527
+              ]
+            },
+            "4047": {
+              "prefill_tps": 717.031944862777,
+              "effective_decode_tps": 77.0945009937963,
+              "gen_done_s": 7.317270094004925,
+              "accepted": 173,
+              "offered": 208,
+              "acceptance": 0.8317307692307693,
+              "decode_values": [
+                74.4748938150928,
+                77.0945009937963,
+                77.76900176195394
+              ]
+            }
+          },
+          "ids_equal_to_mtp2_requests": 7,
+          "output_requests": 7
+        },
+        {
+          "case": "mi50-mtp3-normal-a2",
+          "card": "mi50",
+          "window": 3,
+          "smoke": false,
+          "slots": 6425,
+          "min_logged_free_mib": 1394,
+          "groups": {
+            "507": {
+              "prefill_tps": 295.2652728437482,
+              "effective_decode_tps": 78.03926350445067,
+              "gen_done_s": 3.358159366995096,
+              "accepted": 216,
+              "offered": 330,
+              "acceptance": 0.6545454545454545,
+              "decode_values": [
+                52.95383087870263,
+                78.03926350445067,
+                79.10512329275076
+              ]
+            },
+            "4047": {
+              "prefill_tps": 716.7271761268042,
+              "effective_decode_tps": 82.917665349485,
+              "gen_done_s": 7.1801613720017485,
+              "accepted": 220,
+              "offered": 322,
+              "acceptance": 0.6832298136645962,
+              "decode_values": [
+                82.917665349485,
+                83.5182043586063,
+                81.50270614453996
+              ]
+            }
+          },
+          "ids_equal_to_mtp2_requests": 2,
+          "output_requests": 7
+        },
+        {
+          "case": "mi50-mtp4-normal-a2",
+          "card": "mi50",
+          "window": 4,
+          "smoke": false,
+          "slots": 6425,
+          "min_logged_free_mib": 1375,
+          "groups": {
+            "507": {
+              "prefill_tps": 296.214068707642,
+              "effective_decode_tps": 66.56266250650026,
+              "gen_done_s": 3.6353212959947996,
+              "accepted": 229,
+              "offered": 456,
+              "acceptance": 0.5021929824561403,
+              "decode_values": [
+                47.80400358530027,
+                66.56266250650026,
+                75.72172266919073
+              ]
+            },
+            "4047": {
+              "prefill_tps": 715.1819322459222,
+              "effective_decode_tps": 75.21889874831051,
+              "gen_done_s": 7.359257457006606,
+              "accepted": 237,
+              "offered": 432,
+              "acceptance": 0.5486111111111112,
+              "decode_values": [
+                74.74452554744525,
+                75.71724341910678,
+                75.21889874831051
+              ]
+            }
+          },
+          "ids_equal_to_mtp2_requests": 1,
+          "output_requests": 7
+        }
+      ],
+      "user_target_mode": "MTP enabled effective output throughput; acceptance separately reported",
+      "output_comparison_is_not_quality_score": true,
+      "winner_window": 3,
+      "actual_slots": 6425,
+      "target_tps": 50,
+      "target_met_all_contexts": true,
+      "independent_confirmation_done": false
+    },
+    "rx580": {
+      "status": "completed_sweep",
+      "card": "rx580",
+      "steps": [
+        {
+          "case": "rx580-mtp2-normal-a2",
+          "card": "rx580",
+          "window": 2,
+          "smoke": false,
+          "slots": 2248,
+          "min_logged_free_mib": 777,
+          "groups": {
+            "507": {
+              "prefill_tps": 99.53667347259305,
+              "effective_decode_tps": 26.30551388232393,
+              "gen_done_s": 9.9564015710057,
+              "accepted": 173,
+              "offered": 208,
+              "acceptance": 0.8317307692307693,
+              "decode_values": [
+                22.02036884117809,
+                26.906018119521576,
+                26.30551388232393
+              ]
+            },
+            "4047": {
+              "prefill_tps": 105.44032473639919,
+              "effective_decode_tps": 26.241876294155034,
+              "gen_done_s": 43.26956117100781,
+              "accepted": 172,
+              "offered": 209,
+              "acceptance": 0.8229665071770335,
+              "decode_values": [
+                26.343411060116487,
+                26.10806290411406,
+                26.241876294155034
+              ]
+            }
+          },
+          "ids_equal_to_mtp2_requests": 7,
+          "output_requests": 7
+        },
+        {
+          "case": "rx580-mtp3-normal-a2",
+          "card": "rx580",
+          "window": 3,
+          "smoke": false,
+          "slots": 2248,
+          "min_logged_free_mib": 771,
+          "groups": {
+            "507": {
+              "prefill_tps": 99.59337615652072,
+              "effective_decode_tps": 23.514715067788515,
+              "gen_done_s": 10.535923508999986,
+              "accepted": 214,
+              "offered": 334,
+              "acceptance": 0.6407185628742516,
+              "decode_values": [
+                21.273766786331603,
+                23.514715067788515,
+                25.720371337861188
+              ]
+            },
+            "4047": {
+              "prefill_tps": 105.40462405163186,
+              "effective_decode_tps": 25.979825042115735,
+              "gen_done_s": 43.50262476100761,
+              "accepted": 219,
+              "offered": 324,
+              "acceptance": 0.6759259259259259,
+              "decode_values": [
+                24.53282223287015,
+                25.979825042115735,
+                26.104335767018807
+              ]
+            }
+          },
+          "ids_equal_to_mtp2_requests": 2,
+          "output_requests": 7
+        },
+        {
+          "case": "rx580-mtp4-normal-a2",
+          "card": "rx580",
+          "window": 4,
+          "smoke": false,
+          "slots": 2248,
+          "min_logged_free_mib": 767,
+          "groups": {
+            "507": {
+              "prefill_tps": 99.60511581304885,
+              "effective_decode_tps": 20.180680151985747,
+              "gen_done_s": 11.434093663003296,
+              "accepted": 222,
+              "offered": 477,
+              "acceptance": 0.46540880503144655,
+              "decode_values": [
+                18.431056329915908,
+                20.180680151985747,
+                20.318105336677355
+              ]
+            },
+            "4047": {
+              "prefill_tps": 105.05603247988826,
+              "effective_decode_tps": 21.189246457422858,
+              "gen_done_s": 44.4335588929971,
+              "accepted": 225,
+              "offered": 468,
+              "acceptance": 0.4807692307692308,
+              "decode_values": [
+                21.189246457422858,
+                21.703007901251315,
+                19.596735918673545
+              ]
+            }
+          },
+          "ids_equal_to_mtp2_requests": 1,
+          "output_requests": 7
+        }
+      ],
+      "user_target_mode": "MTP enabled effective output throughput; acceptance separately reported",
+      "output_comparison_is_not_quality_score": true,
+      "winner_window": 2,
+      "actual_slots": 2248,
+      "target_tps": 40,
+      "target_met_all_contexts": false,
+      "independent_confirmation_done": false
+    }
+  },
+  "independent_confirmation": {
+    "mi50": {
+      "status": "passed",
+      "case": "mi50-mtp3-confirm-a3",
+      "window": 3,
+      "card": "mi50",
+      "groups": {
+        "507": {
+          "prefill_tps": 296.4565547889136,
+          "effective_decode_tps": 78.412153883852,
+          "gen_done_s": 3.343380268997862,
+          "accepted": 216,
+          "offered": 330,
+          "acceptance": 0.6545454545454545,
+          "decode_values": [
+            53.16939436736728,
+            78.412153883852,
+            79.35523868567886
+          ]
+        },
+        "4047": {
+          "prefill_tps": 717.654986522911,
+          "effective_decode_tps": 83.21414640488882,
+          "gen_done_s": 7.19683416299813,
+          "accepted": 220,
+          "offered": 322,
+          "acceptance": 0.6832298136645962,
+          "decode_values": [
+            83.21414640488882,
+            83.79705400981997,
+            81.8676047329709
+          ]
+        }
+      },
+      "actual_slots": 6425,
+      "ids_equal_to_same_MTP_requests": 7,
+      "output_requests": 7,
+      "target_met_all_contexts": true
+    },
+    "rx580": {
+      "status": "passed",
+      "case": "rx580-mtp2-confirm-a3",
+      "window": 2,
+      "card": "rx580",
+      "groups": {
+        "507": {
+          "prefill_tps": 99.56012881941717,
+          "effective_decode_tps": 26.195153896529145,
+          "gen_done_s": 9.978708998998627,
+          "accepted": 173,
+          "offered": 208,
+          "acceptance": 0.8317307692307693,
+          "decode_values": [
+            21.97085428860777,
+            26.780483722487237,
+            26.195153896529145
+          ]
+        },
+        "4047": {
+          "prefill_tps": 105.43592950095744,
+          "effective_decode_tps": 26.129914669497406,
+          "gen_done_s": 43.30436127100256,
+          "accepted": 172,
+          "offered": 209,
+          "acceptance": 0.8229665071770335,
+          "decode_values": [
+            26.230583220623796,
+            25.968756340028403,
+            26.129914669497406
+          ]
+        }
+      },
+      "actual_slots": 2248,
+      "ids_equal_to_same_MTP_requests": 7,
+      "output_requests": 7,
+      "target_met_all_contexts": false
+    }
+  }
+}

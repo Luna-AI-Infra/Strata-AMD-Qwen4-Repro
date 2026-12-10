@@ -1,0 +1,128 @@
+{
+  "mi50": {
+    "binary": "${WORKSPACE}/experiments/runs/2026-12-06-mi50-hotspots/deploy/strata",
+    "binary_sha256": "1b0aa1676f6850b2f2fefa415928ee5fdbfb84bb2ebe1cdd700406cb379ef80c",
+    "environment": {
+      "Q4_CARD": "mi50",
+      "Q4_SDMA": "1",
+      "Q4_OPT_BINARY": "${WORKSPACE}/experiments/runs/2026-12-06-mi50-hotspots/deploy/strata",
+      "STRATA_GFX906_MMVQ_ROWS": "auto",
+      "STRATA_GFX906_GR_UP_TILE": "8",
+      "STRATA_SH_STREAM": "0",
+      "STRATA_VERIFY_DEVICE_HITS": "1",
+      "Q4_PCIE_FRAC": "0",
+      "Q4_RESERVE": "768",
+      "Q4_EXPERT_CACHE": "6000",
+      "HSA_ENABLE_SDMA": "1",
+      "LD_LIBRARY_PATH": "/opt/rocm/lib",
+      "LD_PRELOAD": "${WORKSPACE}/experiments/runs/2026-12-07-rx580/hip_sysfs_meminfo.so",
+      "STRATA_HIP_SYSFS_MEMINFO": "1"
+    },
+    "parent_noMTP_sha": "1b0aa1676f6850b2f2fefa415928ee5fdbfb84bb2ebe1cdd700406cb379ef80c",
+    "memory_policy": "Common explicit largest-blob cache budget across MTP widths; actual slots validated from logs. Per-card budgets differ for physical VRAM.",
+    "mtp": true,
+    "window": 3,
+    "actual_slots": 6425,
+    "metrics": {
+      "507": {
+        "prefill_tps": 296.4565547889136,
+        "effective_decode_tps": 78.412153883852,
+        "gen_done_s": 3.343380268997862,
+        "accepted": 216,
+        "offered": 330,
+        "acceptance": 0.6545454545454545,
+        "decode_values": [
+          53.16939436736728,
+          78.412153883852,
+          79.35523868567886
+        ]
+      },
+      "4047": {
+        "prefill_tps": 717.654986522911,
+        "effective_decode_tps": 83.21414640488882,
+        "gen_done_s": 7.19683416299813,
+        "accepted": 220,
+        "offered": 322,
+        "acceptance": 0.6832298136645962,
+        "decode_values": [
+          83.21414640488882,
+          83.79705400981997,
+          81.8676047329709
+        ]
+      }
+    },
+    "target_tps": 50,
+    "target_met_all_contexts": true,
+    "scope": "Single card/request,507/4047x3,128out,math32warmup,greedy,KVint8/context8192; MTP effective output throughput with acceptance. Not generic quality or HTTP concurrency qualification.",
+    "quality_guaranteed": false,
+    "system_default_changed": false,
+    "rollback": "Omit --mtp to use historical noMTP; keep previous artifacts. Window changes explicit --spec/--mtp-max-t."
+  },
+  "rx580": {
+    "binary": "${WORKSPACE}/experiments/runs/2026-12-08-rx580-experts/strata-experts",
+    "binary_sha256": "ad0e584531e468dd6682f445e15027bd91ec4ec697787312dc7aa0ce97b11ca4",
+    "environment": {
+      "ROCR_VISIBLE_DEVICES": "0",
+      "HIP_VISIBLE_DEVICES": "0",
+      "HSA_ENABLE_SDMA": "1",
+      "LD_LIBRARY_PATH": "/dev/shm/matched-rocm612-libs/lib:/opt/rocm/lib",
+      "LD_PRELOAD": "${WORKSPACE}/experiments/runs/2026-12-07-rx580/hip_sysfs_meminfo.so",
+      "STRATA_HIP_SYSFS_MEMINFO": "1",
+      "Q4_CARD": "rx580",
+      "Q4_SDMA": "1",
+      "STRATA_SH_STREAM": "0",
+      "STRATA_VERIFY_DEVICE_HITS": "1",
+      "Q4_PCIE_FRAC": "0",
+      "Q4_RESERVE": "768",
+      "Q4_EXPERT_CACHE": "2100",
+      "Q4_GEMM_SO": "${WORKSPACE}/experiments/runs/2026-12-06-amd-targets/kernel-work/register_gemm_typed.so",
+      "STRATA_AMD_REG_GEMM": "1",
+      "STRATA_AMD_GEMM_TILE": "auto",
+      "STRATA_AMD_GR_DOWN_ROWCTA": "1",
+      "STRATA_GFX803_Q6_SUB32": "1",
+      "STRATA_GFX803_Q6_PREFETCH2": "0",
+      "STRATA_AMD_Q6_EXPERT_SUB32": "1",
+      "STRATA_HIP_ROUTER_FAST": "1",
+      "Q4_OPT_BINARY": "${WORKSPACE}/experiments/runs/2026-12-08-rx580-experts/strata-experts"
+    },
+    "parent_noMTP_sha": "ad0e584531e468dd6682f445e15027bd91ec4ec697787312dc7aa0ce97b11ca4",
+    "memory_policy": "Common explicit largest-blob cache budget across MTP widths; actual slots validated from logs. Per-card budgets differ for physical VRAM.",
+    "mtp": true,
+    "window": 2,
+    "actual_slots": 2248,
+    "metrics": {
+      "507": {
+        "prefill_tps": 99.56012881941717,
+        "effective_decode_tps": 26.195153896529145,
+        "gen_done_s": 9.978708998998627,
+        "accepted": 173,
+        "offered": 208,
+        "acceptance": 0.8317307692307693,
+        "decode_values": [
+          21.97085428860777,
+          26.780483722487237,
+          26.195153896529145
+        ]
+      },
+      "4047": {
+        "prefill_tps": 105.43592950095744,
+        "effective_decode_tps": 26.129914669497406,
+        "gen_done_s": 43.30436127100256,
+        "accepted": 172,
+        "offered": 209,
+        "acceptance": 0.8229665071770335,
+        "decode_values": [
+          26.230583220623796,
+          25.968756340028403,
+          26.129914669497406
+        ]
+      }
+    },
+    "target_tps": 40,
+    "target_met_all_contexts": false,
+    "scope": "Single card/request,507/4047x3,128out,math32warmup,greedy,KVint8/context8192; MTP effective output throughput with acceptance. Not generic quality or HTTP concurrency qualification.",
+    "quality_guaranteed": false,
+    "system_default_changed": false,
+    "rollback": "Omit --mtp to use historical noMTP; keep previous artifacts. Window changes explicit --spec/--mtp-max-t."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "measured_date": "2026-12-08",
+  "board": "Supermicro X9DAi",
+  "cpu": "2 x Intel Xeon E5-2620 v2 (AVX1)",
+  "ram": "4 x 64GB DDR3, 256GB total",
+  "gpu": {
+    "mi50": "gfx906, approximately16GiB",
+    "rx580": "2048SP gfx803,8GiB"
+  },
+  "os": "Ubuntu22.04.5",
+  "linux": "5.15.0-204-generic",
+  "python": "3.10.12 / GCC11.4.0",
+  "rocm": "6.2.4",
+  "rx580_isolated_blas": "ROCm6.1.2 hipBLAS2.1.0.60102 / rocBLAS4.1.2.60102 plus digest-pinned gfx803 data",
+  "amdgpu": "Historical kernel amdgpu5.15.0-204-generic; retained module srcversion1F085854BF59D6CED7FA9C3, vermagic5.15.0-204-generic SMP mod_unload modversions. No separate proprietary driver version.",
+  "compiler": "Retained ROCm toolchain: HIP6.2.41134-65d174c3e; AMD clang18.0.0git roc-6.2.4 /1e2c94795ee0d6ab8e2ff3035965a6b74e11b475; GCC11.4.0. Checked2026-12-10, not a fresh historical version measurement.",
+  "pytorch": "not used by native engine",
+  "power_limits_w": "RX580120 / MI50190; transient samples can exceed cap",
+  "validation": "Clean HIP engine+4interposers build passed for each target on2026-12-10. Portable AMD GPU replay pending; current host hasNVIDIA cards.",
+  "packaging_host": "2026-12-10 verification host now has2x2080Ti and Linux5.15.0-208; AMD GPU replay impossible on current hardware. Source compilation uses explicit gfx803/gfx906 targets, no inference.",
+  "historical_kernel_package": "linux-image-5.15.0-204-generic 5.15.0-204.214 (retained package checked2026-12-10)",
+  "retained_python_packages_checked_2026_12_10": {
+    "numpy": "2.2.6",
+    "regex": "2026.9.29",
+    "cmake": "4.4.4"
+  }
+}
