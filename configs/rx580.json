@@ -1,0 +1,21 @@
+{
+  "card": "rx580",
+  "mtp_window": 2,
+  "expert_cache": 2100,
+  "reserve_mib": 768,
+  "environment": {
+    "HSA_ENABLE_SDMA": "1",
+    "STRATA_HIP_SYSFS_MEMINFO": "1",
+    "STRATA_SH_STREAM": "0",
+    "STRATA_VERIFY_DEVICE_HITS": "1",
+    "STRATA_AMD_REG_GEMM": "1",
+    "STRATA_AMD_GEMM_TILE": "auto",
+    "STRATA_AMD_GR_DOWN_ROWCTA": "1",
+    "STRATA_GFX803_Q6_SUB32": "1",
+    "STRATA_GFX803_Q6_PREFETCH2": "0",
+    "STRATA_AMD_Q6_EXPERT_SUB32": "1",
+    "STRATA_HIP_ROUTER_FAST": "1"
+  },
+  "recorded_binary_sha256": "ad0e584531e468dd6682f445e15027bd91ec4ec697787312dc7aa0ce97b11ca4",
+  "expected_slots": 2248
+}

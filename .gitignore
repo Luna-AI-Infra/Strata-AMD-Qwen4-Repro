@@ -1,0 +1,10 @@
+build/
+runtime/
+runs/
+.venv/
+__pycache__/
+*.gguf
+*.so
+*.o
+*.a
+dependencies/cache/

@@ -1,0 +1,16 @@
+{
+  "card": "mi50",
+  "mtp_window": 3,
+  "expert_cache": 6000,
+  "reserve_mib": 768,
+  "environment": {
+    "STRATA_GFX906_MMVQ_ROWS": "auto",
+    "STRATA_GFX906_GR_UP_TILE": "8",
+    "STRATA_SH_STREAM": "0",
+    "STRATA_VERIFY_DEVICE_HITS": "1",
+    "HSA_ENABLE_SDMA": "1",
+    "STRATA_HIP_SYSFS_MEMINFO": "1"
+  },
+  "recorded_binary_sha256": "1b0aa1676f6850b2f2fefa415928ee5fdbfb84bb2ebe1cdd700406cb379ef80c",
+  "expected_slots": 6425
+}

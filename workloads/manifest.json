@@ -1,0 +1,50 @@
+[
+  {
+    "file": "context-10000.tokens",
+    "tokens": 10000,
+    "bytes": 36731,
+    "sha256": "2eaf06af5f377d1513fe336e304e807faf716472acd3b8171afbdf2e541cf18d"
+  },
+  {
+    "file": "context-1000000.tokens",
+    "tokens": 1000000,
+    "bytes": 3660765,
+    "sha256": "c9e133c8e76b7b0911b8fd0b9a28ffc538e23a4273433357ceff47ef581ea7dd"
+  },
+  {
+    "file": "context-131072.tokens",
+    "tokens": 131072,
+    "bytes": 479943,
+    "sha256": "c5a107bb0192eac0b72b57ec5e8f1f40a55d040338789d4f74a8113f5ec1ef98"
+  },
+  {
+    "file": "context-32768.tokens",
+    "tokens": 32768,
+    "bytes": 120066,
+    "sha256": "a0ab6f15df5869fdb9a82e4e86672766ec6fdc8b37d3b15d3f1d2f4f0d37c004"
+  },
+  {
+    "file": "context-524288.tokens",
+    "tokens": 524288,
+    "bytes": 1919359,
+    "sha256": "d1a7f929639b0a4c91287727d83c94d2322324adbe3499236923f2240d1372d8"
+  },
+  {
+    "file": "context_4096.tokens",
+    "tokens": 4047,
+    "bytes": 19418,
+    "sha256": "b9c5a6555ae85dd35baf0a60139c87adf5289a76e9cc526d72c68082d531c72c"
+  },
+  {
+    "file": "context_512.tokens",
+    "tokens": 507,
+    "bytes": 2438,
+    "sha256": "23f727a0b584d74d5ac8fca99f19c803ab4bdd01dc597b6360471d20a53b677f"
+  },
+  {
+    "file": "math.tokens",
+    "tokens": 73,
+    "bytes": 401,
+    "sha256": "87038381e41145b44b938b05e94cf7e21128f4c70d4f01e5d5b96a2a94711c04"
+  }
+]
