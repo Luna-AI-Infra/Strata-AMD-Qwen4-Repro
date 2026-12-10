@@ -2,8 +2,8 @@
   "files": [
     {
       "path": ".gitattributes",
-      "bytes": 136,
-      "sha256": "44952fe6cfa9d35100e3db0ed4cefd9683841ffb7b531b9d3a19df079dfa3abe"
+      "bytes": 143,
+      "sha256": "14a9f838f9f51a05ff363043a028843b6614f13658985dc7068581d914a60d31"
     },
     {
       "path": ".gitignore",
